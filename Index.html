@@ -1,0 +1,551 @@
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Peticija v podporo Zoranu Stevanoviću</title>
+
+<meta name="description" content="Javna peticija v podporo Zoranu Stevanoviću.">
+
+<style>
+
+:root {
+  --dark: #111827;
+  --background: #f4f5f7;
+  --text: #111827;
+  --muted: #667085;
+  --white: #ffffff;
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+/* ================================
+   GLAVA
+================================ */
+
+.hero {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 75px 20px 95px;
+}
+
+.kicker {
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  opacity: 0.7;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 64px);
+  line-height: 1.06;
+  max-width: 850px;
+  margin: 0 auto;
+  font-weight: 900;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 23px auto 0;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #d1d5db;
+}
+
+/* ================================
+   GLAVNI OVOJ
+================================ */
+
+.container {
+  max-width: 920px;
+  margin: -50px auto 0;
+  padding: 0 18px 70px;
+  position: relative;
+}
+
+/* ================================
+   ŠTEVEC
+================================ */
+
+.counter {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 35px 20px 30px;
+  text-align: center;
+
+  box-shadow:
+    0 18px 50px rgba(0,0,0,0.12);
+}
+
+.counter-number {
+  font-size: clamp(58px, 12vw, 100px);
+  line-height: 1;
+  font-weight: 900;
+  letter-spacing: -5px;
+}
+
+.counter-label {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.counter-status {
+  margin-top: 13px;
+  color: #98a2b3;
+  font-size: 12px;
+}
+
+.refresh-button {
+  margin-top: 12px;
+  border: none;
+  background: none;
+  color: #667085;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.refresh-button:hover {
+  text-decoration: underline;
+}
+
+/* ================================
+   PETICIJA
+================================ */
+
+.petition {
+  margin-top: 55px;
+}
+
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.intro h2 {
+  font-size: 31px;
+  margin: 0 0 13px;
+}
+
+.intro p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.sign-button {
+  display: inline-block;
+  margin-top: 22px;
+  background: var(--dark);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  padding: 15px 28px;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.sign-button:hover {
+  opacity: 0.9;
+}
+
+/* ================================
+   GOOGLE FORM
+================================ */
+
+.form-card {
+  margin-top: 28px;
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+
+  box-shadow:
+    0 8px 30px rgba(0,0,0,0.07);
+}
+
+.form-card iframe {
+  display: block;
+  width: 100%;
+  height: 1200px;
+  border: 0;
+}
+
+/* ================================
+   NOGA
+================================ */
+
+footer {
+  background: var(--dark);
+  color: #9ca3af;
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 12px;
+}
+
+/* ================================
+   MOBILNI TELEFON
+================================ */
+
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 52px 17px 75px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .container {
+    margin-top: -40px;
+  }
+
+  .counter {
+    padding: 28px 15px;
+  }
+
+  .counter-number {
+    letter-spacing: -3px;
+  }
+
+  .form-card iframe {
+    height: 1300px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+
+<header class="hero">
+
+  <div class="kicker">
+    JAVNA PETICIJA
+  </div>
+
+  <h1>
+    Peticija v podporo Zoranu Stevanoviću
+  </h1>
+
+  <p>
+    Podprite peticijo s svojim podpisom.
+  </p>
+
+</header>
+
+
+<main class="container">
+
+
+  <!-- ŠTEVEC -->
+
+  <section class="counter">
+
+    <div
+      id="signatureCount"
+      class="counter-number"
+    >
+      ...
+    </div>
+
+    <div class="counter-label">
+      PODPISOV
+    </div>
+
+    <div
+      id="counterStatus"
+      class="counter-status"
+    >
+      Pridobivam trenutno število podpisov ...
+    </div>
+
+    <button
+      class="refresh-button"
+      onclick="loadSignatureCount()"
+    >
+      ↻ Osveži števec
+    </button>
+
+  </section>
+
+
+
+  <!-- PETICIJA -->
+
+  <section class="petition">
+
+    <div class="intro">
+
+      <h2>
+        Podpišite peticijo
+      </h2>
+
+      <p>
+        Če želite podpreti peticijo,
+        izpolnite spodnji obrazec.
+        Vsaka oddaja obrazca se šteje
+        kot en podpis.
+      </p>
+
+      <a
+        class="sign-button"
+        href="#google-form"
+      >
+        PODPIŠI PETICIJO
+      </a>
+
+    </div>
+
+
+
+    <!-- GOOGLE FORM -->
+
+    <div
+      id="google-form"
+      class="form-card"
+    >
+
+      <iframe
+        src="https://docs.google.com/forms/d/e/1FAIpQLSe4b69XVy4kF9xqnpIXhKq9B3yMzyxekKarhchl0yi0d8eZ6Q/viewform?embedded=true"
+        title="Peticija"
+      >
+      </iframe>
+
+    </div>
+
+  </section>
+
+</main>
+
+
+<footer>
+  Peticija v podporo Zoranu Stevanoviću
+</footer>
+
+
+
+<script>
+
+/*
+========================================
+GOOGLE SHEETS VIR
+========================================
+*/
+
+const SHEET_CSV_URL =
+"https://docs.google.com/spreadsheets/d/e/2PACX-1vT0s9vpSpihUqzqu6v5LarmlS3k-mnnjx80QndaVDUtpMdSiR3Hzt6fxbLGEzGjEj5SP1NuBLgCTKSf/pub?gid=1544280327&single=true&output=csv";
+
+
+/*
+========================================
+OBLIKOVANJE ŠTEVILKE
+========================================
+*/
+
+function formatNumber(number) {
+
+  return Number(number)
+    .toLocaleString("sl-SI");
+
+}
+
+
+/*
+========================================
+PRIDOBI ŠTEVILO PODPISOV
+========================================
+*/
+
+async function loadSignatureCount() {
+
+  const numberElement =
+    document.getElementById(
+      "signatureCount"
+    );
+
+  const statusElement =
+    document.getElementById(
+      "counterStatus"
+    );
+
+
+  statusElement.textContent =
+    "Pridobivam trenutno število podpisov ...";
+
+
+  try {
+
+    /*
+    Dodamo časovni parameter,
+    da brskalnik ne uporabi stare kopije.
+    */
+
+    const url =
+      SHEET_CSV_URL +
+      "&t=" +
+      Date.now();
+
+
+    const response =
+      await fetch(
+        url,
+        {
+          cache: "no-store"
+        }
+      );
+
+
+    if (!response.ok) {
+
+      throw new Error(
+        "HTTP " +
+        response.status
+      );
+
+    }
+
+
+    const text =
+      await response.text();
+
+
+    /*
+    Zavihek Stevec izgleda:
+
+    Podpisi
+    123
+
+    zato vzamemo drugo vrstico.
+    */
+
+    const lines =
+      text
+        .trim()
+        .split(/\r?\n/);
+
+
+    if (lines.length < 2) {
+
+      throw new Error(
+        "V preglednici ni številke."
+      );
+
+    }
+
+
+    let count =
+      lines[1]
+        .replace(/"/g, "")
+        .trim();
+
+
+    /*
+    Preverimo, ali je rezultat
+    dejansko številka.
+    */
+
+    if (!/^\d+$/.test(count)) {
+
+      throw new Error(
+        "Neveljavna vrednost števca."
+      );
+
+    }
+
+
+    numberElement.textContent =
+      formatNumber(count);
+
+
+    const now =
+      new Date();
+
+
+    statusElement.textContent =
+      "Posodobljeno ob " +
+      now.toLocaleTimeString(
+        "sl-SI",
+        {
+          hour: "2-digit",
+          minute: "2-digit"
+        }
+      );
+
+
+  }
+
+  catch (error) {
+
+
+    console.error(
+      "Napaka števca:",
+      error
+    );
+
+
+    numberElement.textContent =
+      "—";
+
+
+    statusElement.textContent =
+      "Števca trenutno ni mogoče naložiti.";
+
+  }
+
+}
+
+
+/*
+========================================
+PRVI ZAGON
+========================================
+*/
+
+loadSignatureCount();
+
+
+/*
+========================================
+SAMODEJNO OSVEŽEVANJE
+========================================
+
+30.000 ms = 30 sekund
+*/
+
+setInterval(
+  loadSignatureCount,
+  30000
+);
+
+</script>
+
+
+</body>
+</html>
